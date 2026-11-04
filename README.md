@@ -11,3 +11,17 @@ Repository containing lab experiments, practice assignments, and Express/MongoDB
 - `Experiment-5/` – HTTP Routes in Node.js
 - `Assignment/` – Practice exercises on core Node.js modules, async JS, and Express
 - `server.js` & `students.js` – Express + Mongoose Student CRUD API
+
+## Prerequisites
+
+- Node.js (v18+ recommended)
+- npm
+- MongoDB (for the Student CRUD API in `server.js`)
+
+## Running Experiments
+
+Run any script directly using Node.js:
+
+```bash
+node <path-to-file>.js
+```
