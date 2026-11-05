@@ -33,7 +33,10 @@ It also covers asynchronous execution using mechanisms such as:
 From the `JS` directory:
 
 ```bash
-node Experiment-1/exp1.js
+node Experiment-1/exp1.1.js
+node Experiment-1/exp1.2.js
+node Experiment-1/exp1.3.js
+node Experiment-1/event.js
 ```
 
 ## Expected Result
