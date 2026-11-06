@@ -34,7 +34,7 @@ The operations include:
 From the `JS` directory:
 
 ```bash
-node Experiment-2/exp2.js
+node Experiment-2/Experiment2.js
 ```
 
 ## Expected Result
@@ -44,3 +44,8 @@ The program performs the requested file operations and displays the correspondin
 ## Learning Outcome
 
 This experiment demonstrates basic file handling and CRUD operations using Node.js.
+
+## Notes
+
+- Synchronous methods (`readFileSync`, `writeFileSync`) block the event loop until completion.
+- Asynchronous methods (`readFile`, `writeFile`, `fs.promises`) keep the event loop non-blocking.
