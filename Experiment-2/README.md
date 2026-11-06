@@ -16,7 +16,7 @@ To understand how Node.js can create, read, update, and delete files.
 
 ## Main File
 
-`exp2.js`
+`Experiment2.js`
 
 ## Description
 
