@@ -16,7 +16,7 @@ To understand how the Node.js `http` module can be used to create a web server a
 
 ## Main File
 
-`exp3.js`
+`Experiment3.js`
 
 ## Description
 
