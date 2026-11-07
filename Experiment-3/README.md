@@ -33,7 +33,7 @@ The server responds to client requests and demonstrates HTTP response status and
 From the `JS` directory:
 
 ```bash
-node Experiment-3/exp3.js
+node Experiment-3/Experiment3.js
 ```
 
 Open the server in a browser using the URL displayed by the program.
@@ -51,3 +51,11 @@ The server also demonstrates HTTP response headers and status code.
 ## Learning Outcome
 
 This experiment demonstrates the basic working of an HTTP server and request-response communication in Node.js.
+
+## Common HTTP Status Codes
+
+| Code | Meaning |
+| --- | --- |
+| 200 | OK – Request succeeded |
+| 404 | Not Found – Resource does not exist |
+| 500 | Internal Server Error – Server encountered an error |
