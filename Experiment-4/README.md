@@ -79,3 +79,8 @@ Ensure `express`, `graphql`, and `express-graphql` are installed before running:
 ```bash
 npm install express graphql express-graphql
 ```
+
+## Additional Files
+
+- `express.js` – Express server practice file
+- `page.js` – Route/page handler practice
