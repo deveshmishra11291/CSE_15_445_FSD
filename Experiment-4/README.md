@@ -71,3 +71,11 @@ The GraphiQL interface displays the requested GraphQL query results.
 ## Learning Outcome
 
 This experiment demonstrates the basic implementation of a GraphQL API using Node.js and Express.
+
+## Dependencies
+
+Ensure `express`, `graphql`, and `express-graphql` are installed before running:
+
+```bash
+npm install express graphql express-graphql
+```
