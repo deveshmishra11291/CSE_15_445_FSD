@@ -133,3 +133,11 @@ The server performs create, read, update, and delete operations on the user data
 ## Learning Outcome
 
 This experiment demonstrates how HTTP methods and Express.js routes are used to implement CRUD-style operations in a Node.js application.
+
+## Sample curl Commands
+
+```bash
+curl http://localhost:3000/users
+curl -X POST http://localhost:3000/users -H "Content-Type: application/json" -d '{"name":"Rahul","email":"rahul@gmail.com"}'
+curl -X DELETE http://localhost:3000/users/1
+```
