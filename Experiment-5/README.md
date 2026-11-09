@@ -15,7 +15,9 @@ To understand how different HTTP methods are used to perform operations on resou
 
 ## Files
 
-* `exp5.js` – Complete implementation of GET, POST, PUT and DELETE
+* `exp-5` – Experiment 5 implementation file
+* `get_method.js` – GET method route practice
+* `question.js` – Additional route exercise
 * `getpost.js` – Existing GET and POST practice
 * `reqMethod.js` – Existing request-method practice
 
