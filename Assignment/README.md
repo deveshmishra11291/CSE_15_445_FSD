@@ -15,3 +15,10 @@ This directory contains practice scripts covering Node.js core modules, asynchro
 - `async.js` – Asynchronous callbacks / async-await patterns
 - `promise_resolve.js` – Handling resolved Promises
 - `promise_reject.js` – Handling rejected Promises and errors
+
+## Express & HTTP Practice
+
+- `express.js` – Basic Express app setup
+- `get_method.js` – Handling HTTP GET requests
+- `getpost.js` – Handling GET and POST requests
+- `question.js` – Assignment problem solution
