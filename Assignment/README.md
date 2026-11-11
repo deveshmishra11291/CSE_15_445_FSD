@@ -8,3 +8,10 @@ This directory contains practice scripts covering Node.js core modules, asynchro
 - `file_system.js` – Working with files using `fs`
 - `event.js` & `id_name_using_eventEmiter.js` – `EventEmitter` exercises
 - `id_name_server_http.js` – HTTP server exercise
+
+## Asynchronous JavaScript
+
+- `sync.js` – Synchronous execution flow
+- `async.js` – Asynchronous callbacks / async-await patterns
+- `promise_resolve.js` – Handling resolved Promises
+- `promise_reject.js` – Handling rejected Promises and errors
