@@ -22,3 +22,11 @@ This directory contains practice scripts covering Node.js core modules, asynchro
 - `get_method.js` – Handling HTTP GET requests
 - `getpost.js` – Handling GET and POST requests
 - `question.js` – Assignment problem solution
+
+## General Practice Scripts
+
+- `hello.js` – Intro Node.js script
+- `maths.js` – Basic math module/functions
+- `practice1.js` – General JavaScript practice
+- `script.js` – Helper/practice script
+- `xyz.js` – Scratch exercise
