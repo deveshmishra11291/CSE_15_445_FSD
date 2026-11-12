@@ -25,3 +25,12 @@ Run any script directly using Node.js:
 ```bash
 node <path-to-file>.js
 ```
+
+## Student CRUD API (`server.js` & `students.js`)
+
+An Express + Mongoose REST API for managing student records with centralized validation and error handling.
+
+### Environment Variables
+
+- `PORT` (defaults to `3000`)
+- `MONGO_URI` (defaults to `mongodb://127.0.0.1:27017/studentdb`)
