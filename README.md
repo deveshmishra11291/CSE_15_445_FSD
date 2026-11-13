@@ -34,3 +34,12 @@ An Express + Mongoose REST API for managing student records with centralized val
 
 - `PORT` (defaults to `3000`)
 - `MONGO_URI` (defaults to `mongodb://127.0.0.1:27017/studentdb`)
+
+### Endpoints
+
+| Method | Route | Description |
+| --- | --- | --- |
+| `POST` | `/students` | Create a new student |
+| `GET` | `/students` | Retrieve all students (newest first) |
+| `PUT` | `/students/:id` | Update a student by ObjectId |
+| `DELETE` | `/students/:id` | Delete a student by ObjectId |
