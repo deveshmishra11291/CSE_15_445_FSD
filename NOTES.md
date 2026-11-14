@@ -10,3 +10,9 @@
 
 - Always prefer async `fs` APIs (`fs.promises`) in server handlers to avoid blocking requests.
 - `http.createServer((req, res) => ...)` sets headers via `res.writeHead(status, headers)` and completes with `res.end()`.
+
+## 3. Express.js Middleware & Routing
+
+- `express.json()` parses incoming JSON request bodies.
+- Route-level middleware (such as ObjectId validation) keeps handlers focused and prevents unnecessary DB calls.
+- Error-handling middleware takes four arguments: `(err, req, res, next)`.
